@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        FULL_NAME: "Muhammad Alviansyah"
+        ROLE: "Mahasiswa Sistem Informasi"
+        UNIVERSITY: "STMIK Tazkia"
+        SEMESTER: "2"
+        EMAIL: "alvian@gmail.com"
+        LOCATION: "Bogor"
+        BIO: "Tulis bio di sini"
+        SKILLS: "Docker, Nginx, Linux"
+    ports:
+      - "8401:80"
+    container_name: profil-alvian-soal1d
+    restart: unless-stopped
